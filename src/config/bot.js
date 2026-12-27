@@ -12,7 +12,7 @@ module.exports = {
         prefix: '!',
         footer: `2021 - ${new Date().getFullYear()}`, 
         botInvite: `https://discord.com/oauth2/authorize?client_id=1581764259824795761&permissions=8&integration_type=0&scope=bot+applications.commands`,
-        serverInvite: "https://discord.gg/qHXxpQKC2H",
+        serverInvite: "https://discord.gg/kr9dbbhkc",
     },
 
     wordList: `Airplane
